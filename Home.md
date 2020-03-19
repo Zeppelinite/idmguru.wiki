@@ -1,5 +1,5 @@
 # Welcome to the IDMGuru wiki!
-[IDM Search Engine](https://cse.google.com/cse?cx=003865878839644071938:rgyheqnhf0w{:target="_blank"})
+[IDM Search Engine](https://cse.google.com/cse?cx=003865878839644071938:rgyheqnhf0w)
 
 [Linux Search Engine](https://cse.google.com/cse?cx=003865878839644071938:nab3baqxsof)
 
