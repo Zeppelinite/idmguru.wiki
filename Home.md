@@ -29,4 +29,7 @@
 [Network]()
 
 ---
-### Docs
+### Documentation
+[IDM Docs]()
+
+[Linux Docs]()
